@@ -1,0 +1,6 @@
+QUARTUS_VERSION = "22.1"
+DATE = "00:00:00  December 20, 2026"
+
+# Revisions
+
+PROJECT_REVISION = "MacIIcx_SiDi128"
